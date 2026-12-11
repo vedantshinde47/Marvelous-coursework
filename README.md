@@ -1,2 +1,2 @@
-# Marvelous-coursework
-MARVELOUS INFO SYSTEMS assignment 
+# Marvelous-Infosystems-Python-Programmming-Assignments
+MARVELOUS INFOSYSTEMS PYTHON PROGRAMMING ASSIGNMENTS
